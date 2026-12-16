@@ -1,0 +1,7 @@
+raw_rows: 1665
+duplicates_removed: 45
+cleaned_rows: 1257
+cleaned_columns: 10
+distinct_cities: 8
+distinct_cuisines: 12
+missing_values: 0
